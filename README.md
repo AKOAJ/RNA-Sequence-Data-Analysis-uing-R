@@ -49,9 +49,9 @@ follow scripts <- RNA Seq data analysis.R
 
 ## Key Results
 
-Blanco-Melo et al. highlighted in their publication that "SARS-CoV-2 infection induces low IFN-I and -III levels with a moderate ISG response" and report a strong chemokine expression. I simplified and normalized the data in such a way that I can perform the basic analyses also on a laptop with reduced CPU power. Throughout this exercise, I explored how the authors arrived at these conclusions.
+Blanco-Melo et al. highlighted in their publication that "SARS-CoV-2 infection induces low IFN-I and -III levels with a moderate ISG response" and report a strong chemokine expression. I simplified and normalized the data in such a way that I can perform the basic analyses also on a laptop with reduced CPU power. Throughout this exercise, I explored how the authors arrived at these conclusions with the folowwing analysis result.
 
-## Visualization Examples
+## Visualiazation Report
 <img width="4527" height="3937" alt="sampleHeatmap_NHBE" src="https://github.com/user-attachments/assets/a211485e-c399-43de-aaa3-efde5c84c4d8" />
 <img width="4330" height="3937" alt="PCAplot_NHBE" src="https://github.com/user-attachments/assets/67b5c28d-0553-4133-9807-bd1c97babdf5" />
 <img width="480" height="480" alt="Volcano PLot_NHBE" src="https://github.com/user-attachments/assets/0d493166-9ca1-44d0-8da3-cdda0d5f7365" />

@@ -1,4 +1,4 @@
-# RNA-Sequence-Data-Analysis-uing-R
+# RNA-Sequence-Data-Analysis-using-R
 An RNA-seq analysis project investigating host transcriptional responses to respiratory virus infection (SARS-CoV-2) using R.
 
 ## Overview
